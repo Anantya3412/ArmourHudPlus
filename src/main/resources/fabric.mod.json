@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "armourhudplus",
+  "version": "${version}",
+  "name": "ArmourHud+",
+  "description": "A standalone client-side armor durability HUD with numerical values.",
+  "authors": ["ZypherVision"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.zyphervision.armourhudplus.ArmourHudPlus"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.4",
+    "minecraft": "${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
